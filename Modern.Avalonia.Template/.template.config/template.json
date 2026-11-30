@@ -1,0 +1,20 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Nxa Lab",
+  "classifications": [
+    "Avalonia",
+    "Cross-platform",
+    "Desktop",
+    "Mobile",
+    "Web"
+  ],
+  "identity": "Nxa.Avalonia.Xplat",
+  "name": "Nxa Avalonia Application",
+  "shortName": "nxa-avalonia-xplat",
+  "sourceName": "Modern.Avalonia.Template",
+  "preferNameDirectory": true,
+  "tags": {
+    "language": "C#",
+    "type": "project"
+  }
+}
