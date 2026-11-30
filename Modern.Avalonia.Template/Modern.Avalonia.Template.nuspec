@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<package>
+  <metadata>
+    <id>Nxa.Avalonia.Modern</id>
+    <version>1.0.0</version>
+    <authors>Nxa Lab</authors>
+    <description>Cross-platform Avalonia application template.</description>
+    <packageTypes>
+      <packageType name="Template" />
+    </packageTypes>
+  </metadata>
+
+  <files>
+    <file src=".template.config/**" target="content/.template.config" />
+    <file src="Modern.Avalonia.Template/**" target="content/Modern.Avalonia.Template" />
+    <file src="Modern.Avalonia.Template.Desktop/**" target="content/Modern.Avalonia.Template.Desktop" />
+    <file src="Modern.Avalonia.Template.Browser/**" target="content/Modern.Avalonia.Template.Browser" />
+    <file src="Modern.Avalonia.Template.Android/**" target="content/Modern.Avalonia.Template.Android" />
+    <file src="Modern.Avalonia.Template.iOS/**" target="content/Modern.Avalonia.Template.iOS" />
+    <file src="Directory.Build.props" target="content/" />
+    <file src="Directory.Packages.props" target="content/" />
+    <file src="Modern.Avalonia.Template.sln" target="content/" />
+  </files>
+</package>

@@ -1,0 +1,55 @@
+
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <PackageId>Nxa.Avalonia.Modern</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Nxa Lab</Authors>
+    <Description>Modern cross-platform Avalonia application template.</Description>
+    <PackageType>Template</PackageType>
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+    <NoDefaultExcludes>true</NoDefaultExcludes>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../../README.md"
+          Pack="true"
+          PackagePath="/" />
+    <Content Include="../.template.config/**/*"
+             Pack="true"
+             PackagePath="content/.template.config/%(RecursiveDir)%(Filename)%(Extension)" />
+
+    <Content Include="../Modern.Avalonia.Template/**/*"
+             Exclude="../Modern.Avalonia.Template/bin/**;../Modern.Avalonia.Template/obj/**"
+             Pack="true"
+             PackagePath="content/Modern.Avalonia.Template/%(RecursiveDir)%(Filename)%(Extension)" />
+
+    <Content Include="../Modern.Avalonia.Template.Desktop/**/*"
+             Exclude="../Modern.Avalonia.Template.Desktop/bin/**;../Modern.Avalonia.Template.Desktop/obj/**"
+             Pack="true"
+             PackagePath="content/Modern.Avalonia.Template.Desktop/%(RecursiveDir)%(Filename)%(Extension)" />
+
+    <Content Include="../Modern.Avalonia.Template.Browser/**/*"
+             Exclude="../Modern.Avalonia.Template.Browser/bin/**;../Modern.Avalonia.Template.Browser/obj/**"
+             Pack="true"
+             PackagePath="content/Modern.Avalonia.Template.Browser/%(RecursiveDir)%(Filename)%(Extension)" />
+
+    <Content Include="../Modern.Avalonia.Template.Android/**/*"
+             Exclude="../Modern.Avalonia.Template.Android/bin/**;../Modern.Avalonia.Template.Android/obj/**"
+             Pack="true"
+             PackagePath="content/Modern.Avalonia.Template.Android/%(RecursiveDir)%(Filename)%(Extension)" />
+
+    <Content Include="../Modern.Avalonia.Template.iOS/**/*"
+             Exclude="../Modern.Avalonia.Template.iOS/bin/**;../Modern.Avalonia.Template.iOS/obj/**"
+             Pack="true"
+             PackagePath="content/Modern.Avalonia.Template.iOS/%(RecursiveDir)%(Filename)%(Extension)" />
+
+    <Content Include="../Directory.Packages.props"
+            Pack="true"
+            PackagePath="content/" />
+  </ItemGroup>
+
+</Project>
