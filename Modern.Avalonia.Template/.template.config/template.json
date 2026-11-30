@@ -9,7 +9,7 @@
     "Web"
   ],
   "identity": "Nxa.Avalonia.Xplat",
-  "name": "Nxa Avalonia Application",
+  "name": "Avalonia Cross-Platform Application",
   "shortName": "nxa-avalonia-xplat",
   "sourceName": "Modern.Avalonia.Template",
   "preferNameDirectory": true,
